@@ -171,7 +171,7 @@ export default function ProfileList() {
                     required
                     onChange={(e: ChangeEvent<HTMLInputElement>) => setCourse(e.target.value)}
                 />
-                <button type="submit">Add Profile</button>
+                <button type="submit">{editingId !== null ? "Update Profile" : "Add Profile"}</button>
             </form>
         </div>
     );
