@@ -133,19 +133,6 @@ export default function ProfileList() {
                 }
             >Add Profile</button>
 
-            <button
-                onClick={() =>
-                    setProfiles((prev) =>
-                        prev.map((profile) =>
-                            profile.id === 2
-                                ? { ...profile, age: 26 }
-                                : profile
-                        )
-                    )
-                }
-            >Update Juan
-            </button>
-
             {error && <p>{error}</p>}
 
             <form onSubmit={handleSubmit}>
