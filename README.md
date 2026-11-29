@@ -111,6 +111,6 @@ This project demonstrates:
 - Metadata API for SEO (page titles, descriptions)
 - Custom type definitions for application data
 
-## Author
+## Olegario
 
 Built as a hands-on learning exercise for Next.js, React, and modern web development fundamentals.
