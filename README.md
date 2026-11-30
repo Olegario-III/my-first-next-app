@@ -112,5 +112,3 @@ This project demonstrates:
 - Custom type definitions for application data
 
 ## Olegario
-
-Built as a hands-on learning exercise for Next.js, React, and modern web development fundamentals.
