@@ -111,4 +111,4 @@ This project demonstrates:
 - Metadata API for SEO (page titles, descriptions)
 - Custom type definitions for application data
 
-## Olegario of aleño 
+## Olegario
